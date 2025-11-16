@@ -1,0 +1,29 @@
+body {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    background: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+#mapCanvas {
+    border: 1px solid #444;
+}
+
+#panel label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#panel input {
+    width: 150px;
+    padding: 6px;
+    margin-top: 4px;
+}
+
+#panel button {
+    margin-top: 15px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
